@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Remotion & Video Assets
+video/my-reel/out/
+video/my-reel/public/img_*.png
+video/my-reel/public/voiceover.mp3
+video/my-reel/public/topic.json
+video/my-reel/public/image_prompts.json
+
+# Generated Content
+output/
+scripts/today_script.txt
+scripts/approved_script.txt
+research/today_story.txt
+research/today_topic.txt
+research/image_prompts.json
+voice/voiceover.mp3
+captions/word_timestamps.json
+upload/video_url.txt
+
+# OS
+.DS_Store
+Thumbs.db

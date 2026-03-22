@@ -1,0 +1,11 @@
+requests
+python-dotenv
+flask
+edge-tts
+feedparser
+beautifulsoup4
+lxml
+openai-whisper
+groq
+yt-dlp
+ollama
